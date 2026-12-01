@@ -1,0 +1,72 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ / IDE
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Flutter / Dart
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication / obfuscation
+app.*.symbols
+app.*.map.json
+
+# Android build outputs
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Widget Preview
+.widget_preview/
+
+# --- Secrets & private credentials (do not commit) ---
+.env
+.env.*
+!.env.example
+**/google-services.json
+**/GoogleService-Info.plist
+lib/firebase_options.dart
+*-firebase-adminsdk*.json
+*service-account*.json
+**/serviceAccount*.json
+key.properties
+**/*.keystore
+**/*.jks
+**/Secrets.xcconfig
+**/secrets/
+
+# Firebase local / CLI junk
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+# Large binaries — publish APK via GitHub Releases, not git history
+*.apk
+*.aab
+/release/*.apk
+/release/*.aab
+
+# Local machine paths
+**/local.properties
