@@ -48,25 +48,28 @@ Pool together. Pay wholesale. Pick up in your quartier.
 
 <img src="screenshots/apk-qr.png" alt="APK QR" width="160" />
 
-<p>Points at the GitHub release APK once published</p>
+<p>Opens the installable APK on your phone</p>
 
 </td>
 <td align="center" width="50%">
 
-**Direct file (local)**
+**Direct download**
 
-`release/guhuza-release.apk` · ≈56 MB
+<p>
+  <a href="https://github.com/mukunzijonathan/GroupBuying/releases/download/v1.0.0/guhuza-release.apk">
+    <img src="https://img.shields.io/badge/⬇️%20Download%20APK-173D2E?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" />
+  </a>
+</p>
 
-```bash
-flutter build apk --release
-cp build/app/outputs/flutter-apk/app-release.apk release/guhuza-release.apk
-```
+<p>≈56 MB · <a href="https://github.com/mukunzijonathan/GroupBuying/releases/tag/v1.0.0">Release v1.0.0</a></p>
 
 </td>
 </tr>
 </table>
 
-**Demo login (Firebase):** `jonathan@auca.ac.rw` / `password1`
+**Install on Android:** open the link on your phone → Download → allow “Install unknown apps” for Chrome/Files if asked → Install.
+
+**Demo login:** `jonathan@auca.ac.rw` / `password1`
 
 </div>
 
