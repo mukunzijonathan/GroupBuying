@@ -32,7 +32,7 @@ Pool together. Pay wholesale. Pick up in your quartier.
 - **EN | RWA** — full English and Kinyarwanda, toggled on every main screen
 - **Light | Dark** — sun / moon theme toggle on every main screen
 - **Validation + states** — form checks, loading, error, and empty screens throughout
-- **Figma-first** — every graded screen designed before build (19 screens × 4 rows)
+- **Figma-first** — every screen designed before built
 
 ---
 
