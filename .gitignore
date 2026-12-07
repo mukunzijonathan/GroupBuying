@@ -68,5 +68,11 @@ ui-debug.log
 /release/*.apk
 /release/*.aab
 
+# Regenerable slideshow frames (keep submission/*.mp4 + poster)
+/submission/video_frames/
+
 # Local machine paths
 **/local.properties
+
+# Regenerable audio intermediates (keep final demo MP4s)
+/submission/audio/

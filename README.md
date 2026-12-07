@@ -1,10 +1,10 @@
-# Guhuza — Neighbourhood Group Buying
+<p align="center">
+  <img src="poster.png" alt="Guhuza capstone poster" width="100%" />
+</p>
 
-Pool together. Pay wholesale. Pick up in your quartier.
+# Guhuza
 
-**Guhuza** is a bilingual Flutter app for AUCA Capstone Project 36 (Group Buying). Neighbours commit into a live **dilu**, unlock the **ikiranguzo** (wholesale) price when the minimum is hit, then pay the exact francs and collect at a shared pickup point.
-
-> Built with Flutter, Riverpod, Firebase Auth & Cloud Firestore. English + Kinyarwanda. Light + dark.
+Neighbourhood group buying for Rwanda — neighbours pool a product, unlock wholesale (**ikiranguzo**), pay exact francs, and pick up together.
 
 <p align="center">
   <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
@@ -16,29 +16,34 @@ Pool together. Pay wholesale. Pick up in your quartier.
 </p>
 
 <p align="center">
-  <b>Student:</b> Jonathan MUKUNZI · ID 27132 · Group B<br/>
-  <b>Figma:</b> <a href="https://www.figma.com/design/DJqlWobPNnaZqtUaicrjTg">Guhuza — Group Buying</a> ·
-  <b>Firebase:</b> <code>guhuza-auca</code>
+  <b>Jonathan MUKUNZI</b> · Student ID <b>27132</b> · Group B · AUCA Capstone Project 36<br/>
+  <a href="https://www.figma.com/design/DJqlWobPNnaZqtUaicrjTg">Figma</a> · Firebase <code>guhuza-auca</code>
 </p>
 
 ---
 
-## Highlights
+## Demo
 
-- **Live dilus** — commit a quantity, watch the bar fill, lock wholesale when the minimum hits before the deadline
-- **Organiser + joiner** — start a dilu, notify joiners, run the pickup checklist, or join one near you
-- **Exact money** — pay `quantity × wholesale`; miss the deadline and nobody is charged
-- **Firebase Auth + Firestore** — email/password accounts with live deal updates
-- **EN | RWA** — full English and Kinyarwanda, toggled on every main screen
-- **Light | Dark** — sun / moon theme toggle on every main screen
-- **Validation + states** — form checks, loading, error, and empty screens throughout
-- **Figma-first** — every screen designed before built
+Full product walkthrough (~2 min) with narration + background melody.
+
+<!-- Inline player (works on github.com once this MP4 is on the default branch). -->
+<video src="submission/Guhuza-Demo-Narrated.mp4" controls width="100%" poster="screenshots/demo-thumb.jpg">
+  <a href="submission/Guhuza-Demo-Narrated.mp4">
+    <img src="screenshots/demo-thumb.jpg" alt="Guhuza demo video" width="100%" />
+  </a>
+</video>
+
+<p align="center">
+  <a href="submission/Guhuza-Demo-Narrated.mp4"><b>▶ Play demo</b></a>
+  ·
+  <a href="https://github.com/mukunzijonathan/GroupBuying/releases/download/v1.0.0/Guhuza-Demo-Narrated.mp4">Download MP4</a>
+</p>
 
 ---
 
-<div align="center">
+## Download
 
-## Download for Android
+<div align="center">
 
 <table>
 <tr>
@@ -75,7 +80,20 @@ Pool together. Pay wholesale. Pick up in your quartier.
 
 ---
 
-## Feature Screenshots
+## Features
+
+- **Live dilus** — commit a quantity, watch the bar fill, lock wholesale when the minimum hits before the deadline
+- **Organiser + joiner** — start a dilu, notify joiners, run the pickup checklist, or join one near you
+- **Exact money** — pay `quantity × wholesale`; miss the deadline and nobody is charged
+- **Firebase Auth + Firestore** — email/password accounts with live deal updates
+- **EN | RWA** — full English and Kinyarwanda, toggled on every main screen
+- **Light | Dark** — sun / moon theme toggle on every main screen
+- **Validation + states** — form checks, loading, error, and empty screens throughout
+- **Figma-first** — every screen designed before built (19 screens × 4 rows)
+
+---
+
+## Screenshots
 
 <div align="center">
 
