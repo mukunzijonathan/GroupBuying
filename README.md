@@ -24,19 +24,19 @@ Neighbourhood group buying for Rwanda — neighbours pool a product, unlock whol
 
 ## Demo
 
-Full product walkthrough (~2 min) with narration + background melody.
+Full product walkthrough (~2 min) with background melody (no narration).
 
 <!-- Inline player (works on github.com once this MP4 is on the default branch). -->
-<video src="submission/Guhuza-Demo-Narrated.mp4" controls width="100%" poster="screenshots/demo-thumb.jpg">
-  <a href="submission/Guhuza-Demo-Narrated.mp4">
+<video src="submission/Guhuza-Demo.mp4" controls width="100%" poster="screenshots/demo-thumb.jpg">
+  <a href="submission/Guhuza-Demo.mp4">
     <img src="screenshots/demo-thumb.jpg" alt="Guhuza demo video" width="100%" />
   </a>
 </video>
 
 <p align="center">
-  <a href="submission/Guhuza-Demo-Narrated.mp4"><b>▶ Play demo</b></a>
+  <a href="submission/Guhuza-Demo.mp4"><b>▶ Play demo</b></a>
   ·
-  <a href="https://github.com/mukunzijonathan/GroupBuying/releases/download/v1.0.0/Guhuza-Demo-Narrated.mp4">Download MP4</a>
+  <a href="https://github.com/mukunzijonathan/GroupBuying/releases/download/v1.0.0/Guhuza-Demo.mp4">Download MP4</a>
 </p>
 
 ---
